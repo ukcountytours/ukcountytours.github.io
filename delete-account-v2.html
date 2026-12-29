@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete Account &amp; Data — UK County Tours</title>
+  <meta name="description" content="How to permanently delete your UK County Tours account and associated touring data in-app or by email request.">
+  <style>
+    :root {
+      --canvas: #F6F4EF;
+      --surface: #FFFFFF;
+      --hairline: #D6CFC7;
+      --soft-tint: #EDE9E2;
+      --terracotta: #CF7B52;
+      --terracotta-dark: #B86942;
+      --sage: #4E7D5E;
+      --sage-bg: #EBF3EE;
+      --coral: #C24A3E;
+      --rose-border: #E5BEB8;
+      --rose-bg: #FBECE9;
+      --ink: #4A423C;
+      --muted: #756B63;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--soft-tint);
+      border: 1px solid var(--hairline);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .nav-pill {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      padding: 6px 13px;
+      border-radius: 999px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-pill:hover {
+      border-color: var(--terracotta);
+      color: var(--terracotta-dark);
+    }
+
+    .nav-pill.active {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #FFFFFF;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+
+    .card.highlight {
+      border-color: rgba(78, 125, 94, 0.45);
+    }
+
+    .card.danger {
+      border-color: var(--rose-border);
+    }
+
+    .overline {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 6px;
+    }
+
+    .overline.sage-text {
+      color: var(--sage);
+    }
+
+    .overline.danger-text {
+      color: var(--coral);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 14.5px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ol, ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      font-size: 14.5px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--terracotta-dark);
+      font-weight: 600;
+    }
+
+    .callout {
+      background: var(--sage-bg);
+      border: 1px solid rgba(78, 125, 94, 0.35);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+
+    .callout.warn {
+      background: var(--rose-bg);
+      border-color: var(--rose-border);
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--terracotta);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.3px;
+      padding: 11px 19px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .cta:hover {
+      background: var(--terracotta-dark);
+    }
+
+    code {
+      background: var(--soft-tint);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 4px;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--hairline);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--canvas);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--terracotta-dark);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">UK County Tours • Account &amp; Privacy</div>
+      <h1>Delete Your Account &amp; Data</h1>
+      <p class="subtitle">Developer: UK County Tours (Neil Brian Richardson) • Android App (<code>com.ukcountytours.app</code>)</p>
+      <nav class="nav-links" aria-label="Legal pages">
+        <a class="nav-pill" href="privacy-policy.html">Privacy Policy</a>
+        <a class="nav-pill" href="terms-of-service.html">Terms of Service</a>
+        <a class="nav-pill active" href="delete-account.html">Delete Account</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <p class="overline">Option 1 — Instant Deletion (Recommended)</p>
+      <h2>Delete Directly Inside the UK County Tours App</h2>
+      <p>If you still have <strong>UK County Tours</strong> installed on your Android device, you can permanently delete your account and all synced data immediately:</p>
+      <ol>
+        <li>Open <strong>UK County Tours</strong> and sign in to the account you want to remove.</li>
+        <li>Open the top-right menu (<strong>☰</strong>) and go to <strong>Settings → Data Sync &amp; Backup → Delete Account</strong> (or <strong>My Profile → Delete Account</strong>).</li>
+        <li>Re-enter your current account password, type <code>DELETE</code>, and tap <strong>Permanently Delete Account</strong>.</li>
+      </ol>
+      <div class="callout">
+        <strong>Instant removal:</strong> Your Firebase Authentication login, Cloud Firestore touring records, and private in-app photo/video copies on that device are deleted immediately.
+      </div>
+    </section>
+
+    <section class="card">
+      <p class="overline">Option 2 — Web / Email Request</p>
+      <h2>Already Uninstalled the App? Request Deletion by Email</h2>
+      <p>If you have already uninstalled UK County Tours or can no longer sign in, email our support address from the email address registered to your account:</p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a></li>
+        <li><strong>Subject:</strong> <code>UK County Tours — Account Deletion Request</code></li>
+        <li><strong>Include:</strong> The email address registered to your UK County Tours account and a brief confirmation that you want your account and all associated data permanently deleted.</li>
+      </ul>
+      <a class="cta" href="mailto:ukcountytours@gmail.com?subject=UK%20County%20Tours%20%E2%80%94%20Account%20Deletion%20Request&amp;body=Hello%20UK%20County%20Tours%20Support%2C%0A%0APlease%20permanently%20delete%20my%20UK%20County%20Tours%20account%20and%20all%20associated%20data.%0A%0ARegistered%20account%20email%3A%20%0A%0AI%20understand%20that%20this%20action%20is%20permanent%20and%20cannot%20be%20undone.">
+        Email Account Deletion Request
+      </a>
+      <p style="margin-top: 12px; color: var(--muted); font-size: 13.5px;">
+        We acknowledge requests within <strong>7 days</strong> and permanently complete deletion within <strong>30 days</strong> of verifying account ownership.
+      </p>
+    </section>
+
+    <section class="card danger">
+      <p class="overline danger-text">Data Scope</p>
+      <h2>What Data Is Deleted</h2>
+      <p>When your UK County Tours account is deleted (in-app or by email request), all of the following personal and touring data is permanently erased:</p>
+      <ul>
+        <li>Your login credentials, account identifier (UID), email address, display name, and profile preferences (such as Home Base County, travel mode, companions, and quick travel note).</li>
+        <li>All UK (109 regions) and unlocked European pack progress, including Visited statuses, Go Next flags, and logged Visit Dates.</li>
+        <li>All <strong>My Stays</strong> diary entries, pitches, postcodes, ratings, costs, quick tags, and notes.</li>
+        <li>All vehicle profiles, MOT/Service due dates, Route &amp; Access Notes, travel checklists, and unlocked achievements/badges.</li>
+        <li>Private in-app copies of photos and videos stored in the app's private storage folder on your device (when deleted in-app or when the app is uninstalled).</li>
+      </ul>
+      <div class="callout">
+        <strong>Your phone's Gallery is untouched:</strong> UK County Tours never uploads your photos or videos to our servers and never modifies or deletes files in your device's main Camera Roll / Gallery.
+      </div>
+    </section>
+
+    <section class="card">
+      <p class="overline">Retention &amp; Exceptions</p>
+      <h2>What Data Is Kept &amp; Important Notes</h2>
+      <ul>
+        <li><strong>No touring data retained:</strong> Once deletion completes, no copies of your profile, counties, stays, or notes are retained in UK County Tours databases.</li>
+        <li><strong>Google Play purchase records:</strong> Any one-time in-app purchases (such as Premier Pass or European Expansion Packs) are processed and retained by Google Play under Google's own legal, tax, and accounting policies. Deleting your UK County Tours account does not automatically issue a refund.</li>
+        <li><strong>Email correspondence:</strong> If you submit a deletion request by email, we may retain the confirmation email briefly as a compliance record that your request was fulfilled, after which it is deleted.</li>
+      </ul>
+      <div class="callout warn">
+        <strong>Permanent action:</strong> Account deletion cannot be reversed. If you decide to return later, you will start with a fresh account.
+      </div>
+    </section>
+
+    <footer>
+      <p>UK County Tours • <a href="privacy-policy.html">Privacy Policy</a> • <a href="terms-of-service.html">Terms of Service</a> • <a href="delete-account.html">Delete Account</a></p>
+      <p>Support &amp; Privacy Contact: <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a></p>
+      <p>Last updated: December 2026</p>
+    </footer>
+  </main>
+</body>
+</html>

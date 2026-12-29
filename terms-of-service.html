@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Service — UK County Tours</title>
+  <meta name="description" content="Terms of Service for the UK County Tours Android app (com.ukcountytours.app), covering accounts, one-time Google Play purchases, on-device media, and touring disclaimers.">
+  <style>
+    :root {
+      --canvas: #F6F4EF;
+      --surface: #FFFFFF;
+      --hairline: #D6CFC7;
+      --soft-tint: #EDE9E2;
+      --terracotta: #CF7B52;
+      --terracotta-dark: #B86942;
+      --sage: #4E7D5E;
+      --sage-bg: #EBF3EE;
+      --coral: #C24A3E;
+      --rose-border: #E5BEB8;
+      --rose-bg: #FBECE9;
+      --ink: #4A423C;
+      --muted: #756B63;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--soft-tint);
+      border: 1px solid var(--hairline);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .nav-pill {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      padding: 6px 13px;
+      border-radius: 999px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-pill:hover {
+      border-color: var(--terracotta);
+      color: var(--terracotta-dark);
+    }
+
+    .nav-pill.active {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #FFFFFF;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+
+    .card.highlight {
+      border-color: rgba(78, 125, 94, 0.45);
+    }
+
+    .card.danger {
+      border-color: var(--rose-border);
+    }
+
+    .overline {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 6px;
+    }
+
+    .overline.sage-text {
+      color: var(--sage);
+    }
+
+    .overline.danger-text {
+      color: var(--coral);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 14.5px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ol, ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      font-size: 14.5px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--terracotta-dark);
+      font-weight: 600;
+    }
+
+    .callout {
+      background: var(--sage-bg);
+      border: 1px solid rgba(78, 125, 94, 0.35);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+
+    .callout.warn {
+      background: var(--rose-bg);
+      border-color: var(--rose-border);
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--terracotta);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.3px;
+      padding: 11px 19px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .cta:hover {
+      background: var(--terracotta-dark);
+    }
+
+    code {
+      background: var(--soft-tint);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 4px;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--hairline);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--canvas);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--terracotta-dark);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">UK County Tours • Legal &amp; Terms</div>
+      <h1>Terms of Service</h1>
+      <p class="subtitle">Developer: UK County Tours (Neil Brian Richardson) • Android App (<code>com.ukcountytours.app</code>)</p>
+      <nav class="nav-links" aria-label="Legal pages">
+        <a class="nav-pill" href="privacy-policy.html">Privacy Policy</a>
+        <a class="nav-pill active" href="terms-of-service.html">Terms of Service</a>
+        <a class="nav-pill" href="delete-account.html">Delete Account</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <p class="overline">1. Agreement to These Terms</p>
+      <h2>Using UK County Tours</h2>
+      <p>These Terms of Service ("Terms") govern your use of the <strong>UK County Tours</strong> Android application (<code>com.ukcountytours.app</code>) and related web pages provided by <strong>Neil Brian Richardson</strong>, trading as <strong>UK County Tours</strong> ("we", "us", "our").</p>
+      <p>By creating an account, installing, or using UK County Tours, you agree to these Terms and our <a href="privacy-policy.html">Privacy Policy</a>. If you do not agree, please do not use the app.</p>
+    </section>
+
+    <section class="card">
+      <p class="overline">2. Eligibility &amp; Your Account</p>
+      <h2>Account Registration &amp; Security</h2>
+      <ul>
+        <li><strong>Age requirement:</strong> You must be at least 13 years old (or the minimum age required to consent to digital services in your country) to create an account.</li>
+        <li><strong>Accurate information:</strong> Please use a valid email address you control so you can reset your password, receive support, or verify an account deletion request.</li>
+        <li><strong>Keep your login safe:</strong> You are responsible for safeguarding your password and for activity carried out under your account. Tell us promptly at <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a> if you suspect unauthorised access.</li>
+        <li><strong>Closing your account:</strong> You may permanently delete your account at any time inside the app or via our <a href="delete-account.html">Delete Account page</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="overline">3. Free Edition &amp; One-Time In-App Purchases</p>
+      <h2>Premier Pass &amp; European Expansion Packs</h2>
+      <p>UK County Tours offers a Free Edition alongside optional paid upgrades (such as <strong>Premier Pass</strong> and individual or bundled <strong>European Expansion Packs</strong>):</p>
+      <ul>
+        <li><strong>One-time unlocks (no recurring subscriptions):</strong> Paid features are offered as one-time in-app purchases processed exclusively through <strong>Google Play Billing</strong>. Exact prices (including applicable taxes) are clearly displayed by Google Play before you confirm payment.</li>
+        <li><strong>Restoring purchases:</strong> Eligible purchases linked to your Google Play account can be restored using the in-app Restore Purchases option where supported.</li>
+        <li><strong>Refunds &amp; statutory rights:</strong> All payments and refund requests are handled through Google Play in line with Google Play's refund policy. Nothing in these Terms affects your mandatory statutory rights as a consumer, including under the UK Consumer Rights Act 2015 regarding digital content.</li>
+        <li><strong>Account deletion &amp; purchases:</strong> Deleting your UK County Tours account permanently removes your app profile and touring data, but does not automatically cancel or refund past Google Play transactions.</li>
+        <li><strong>Tester &amp; complimentary access:</strong> Complimentary or beta tester unlocks granted for testing purposes have no cash value and may be adjusted or ended after testing concludes.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="overline">4. Your Content &amp; Private On-Device Media</p>
+      <h2>Ownership &amp; Backups</h2>
+      <p>You retain full ownership of everything you record in UK County Tours — including your visited history, My Stays entries, Route &amp; Access Notes, checklists, and any photos or videos you attach.</p>
+      <p>You grant us a limited, non-exclusive licence solely to store, sync, and display your cloud-saved touring records back to you so the app can function.</p>
+      <div class="callout">
+        <strong>Keep your own photo backups:</strong> Photos and videos added in UK County Tours are stored strictly on your device and are <strong>never uploaded</strong> to our servers. Uninstalling the app, clearing app storage in Android Settings, deleting your account, or losing/replacing your phone will permanently erase those private in-app copies. Please keep original photos safely backed up in your device Gallery or preferred cloud photo service.
+      </div>
+    </section>
+
+    <section class="card danger">
+      <p class="overline danger-text">5. Touring, Route Notes &amp; Vehicle Safety Disclaimer</p>
+      <h2>Personal Reference Tool Only</h2>
+      <p>UK County Tours is a personal travel log and planning companion — it is <strong>not</strong> a sat-nav, official road authority, or vehicle compliance service:</p>
+      <ul>
+        <li><strong>Approximate distances:</strong> Mileage figures shown between counties are approximate estimates calculated from fixed county anchor points for personal tracking, not turn-by-turn driving distances.</li>
+        <li><strong>Route &amp; access notes:</strong> Any road, lane, pitch, width, height, or site notes are personal reminders entered by you. Road conditions, campsite layouts, and access restrictions change — always follow official road signs, Highway Code rules, and on-site guidance.</li>
+        <li><strong>MOT &amp; Service dates:</strong> Vehicle due dates and reminders are convenience prompts only. You remain solely responsible for keeping your vehicle, caravan, motorhome, or tow setup roadworthy, insured, taxed, and compliant with official DVSA and manufacturer schedules.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="overline">6. Acceptable Use &amp; Intellectual Property</p>
+      <h2>Respecting the App &amp; Infrastructure</h2>
+      <ul>
+        <li><strong>Permitted use:</strong> We grant you a personal, non-exclusive, non-transferable, revocable licence to use UK County Tours on compatible Android devices for personal, non-commercial touring and trip tracking.</li>
+        <li><strong>Prohibited actions:</strong> You must not reverse-engineer, decompile, copy, resell, scrape, or attempt to bypass security rules, entitlement checks, or Firebase backend limits, nor store unlawful or harmful material in the service.</li>
+        <li><strong>Our intellectual property:</strong> The UK County Tours name, Waymarker branding, app interface, vector map styling, badges, and source code remain our intellectual property (excluding third-party open-source libraries and public boundary datasets used under their respective licences).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="overline">7. Availability, Updates &amp; Termination</p>
+      <h2>Keeping the Service Running</h2>
+      <p>We work hard to keep UK County Tours accurate and reliable, but occasional maintenance, third-party cloud outages, or device compatibility changes can occur. We may add, refine, or retire features over time to improve the app.</p>
+      <p>We reserve the right to suspend or close an account that materially breaches these Terms, abuses our backend infrastructure, or attempts fraudulent entitlement tampering.</p>
+    </section>
+
+    <section class="card">
+      <p class="overline">8. Limitation of Liability &amp; Governing Law</p>
+      <h2>Legal Notice</h2>
+      <p>To the fullest extent permitted by law, UK County Tours is provided on an "as is" and "as available" basis, and we are not liable for indirect or consequential losses, travel disruption, campsite booking issues, or loss of on-device photos that were not backed up separately.</p>
+      <div class="callout warn">
+        <strong>Your statutory rights remain protected:</strong> Nothing in these Terms excludes or limits liability for death or personal injury caused by negligence, fraud or fraudulent misrepresentation, or any statutory consumer rights that cannot lawfully be excluded under UK law.
+      </div>
+      <p style="margin-top: 12px;"><strong>Governing law:</strong> These Terms are governed by the laws of <strong>England and Wales</strong>. If you are a consumer living in Scotland, Northern Ireland, or another jurisdiction, you also keep any mandatory consumer protections provided by your local law.</p>
+    </section>
+
+    <section class="card">
+      <p class="overline">9. Changes to These Terms &amp; Contact</p>
+      <h2>Getting in Touch</h2>
+      <p>We may update these Terms from time to time (for example, when launching new features or updating Google Play requirements). Continued use of the app after updated Terms are posted means you accept the revised Terms.</p>
+      <p>Questions about these Terms? Email <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      <p>UK County Tours • <a href="privacy-policy.html">Privacy Policy</a> • <a href="terms-of-service.html">Terms of Service</a> • <a href="delete-account.html">Delete Account</a></p>
+      <p>Support &amp; Legal Contact: <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a></p>
+      <p>Last updated: December 2026</p>
+    </footer>
+  </main>
+</body>
+</html>

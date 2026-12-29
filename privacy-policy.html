@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — UK County Tours</title>
+  <meta name="description" content="Privacy Policy for the UK County Tours Android app (com.ukcountytours.app): what data is collected, why it is used, how on-device photos stay private, and your UK GDPR rights.">
+  <style>
+    :root {
+      --canvas: #F6F4EF;
+      --surface: #FFFFFF;
+      --hairline: #D6CFC7;
+      --soft-tint: #EDE9E2;
+      --terracotta: #CF7B52;
+      --terracotta-dark: #B86942;
+      --sage: #4E7D5E;
+      --sage-bg: #EBF3EE;
+      --coral: #C24A3E;
+      --rose-border: #E5BEB8;
+      --rose-bg: #FBECE9;
+      --ink: #4A423C;
+      --muted: #756B63;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--soft-tint);
+      border: 1px solid var(--hairline);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .nav-pill {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      padding: 6px 13px;
+      border-radius: 999px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-pill:hover {
+      border-color: var(--terracotta);
+      color: var(--terracotta-dark);
+    }
+
+    .nav-pill.active {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #FFFFFF;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+
+    .card.highlight {
+      border-color: rgba(78, 125, 94, 0.45);
+    }
+
+    .card.danger {
+      border-color: var(--rose-border);
+    }
+
+    .overline {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 6px;
+    }
+
+    .overline.sage-text {
+      color: var(--sage);
+    }
+
+    .overline.danger-text {
+      color: var(--coral);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 14.5px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ol, ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      font-size: 14.5px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--terracotta-dark);
+      font-weight: 600;
+    }
+
+    .callout {
+      background: var(--sage-bg);
+      border: 1px solid rgba(78, 125, 94, 0.35);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+
+    .callout.warn {
+      background: var(--rose-bg);
+      border-color: var(--rose-border);
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--terracotta);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.3px;
+      padding: 11px 19px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .cta:hover {
+      background: var(--terracotta-dark);
+    }
+
+    code {
+      background: var(--soft-tint);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 4px;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--hairline);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--canvas);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--terracotta-dark);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">UK County Tours • Account &amp; Privacy</div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Developer &amp; Data Controller: UK County Tours (Neil Brian Richardson) • Android App (<code>com.ukcountytours.app</code>)</p>
+      <nav class="nav-links" aria-label="Legal pages">
+        <a class="nav-pill active" href="privacy-policy.html">Privacy Policy</a>
+        <a class="nav-pill" href="terms-of-service.html">Terms of Service</a>
+        <a class="nav-pill" href="delete-account.html">Delete Account</a>
+      </nav>
+    </header>
+
+    <section class="card highlight">
+      <p class="overline sage-text">Privacy at a Glance</p>
+      <h2>Our Privacy-First Commitment</h2>
+      <p><strong>UK County Tours</strong> is designed so you can track every UK county and European region you explore without giving up your privacy:</p>
+      <ul>
+        <li><strong>No ads and no data selling:</strong> We never display third-party adverts, never sell or rent your personal data, and never share your touring log with data brokers.</li>
+        <li><strong>Photos &amp; videos stay on your device:</strong> Selected photos and videos are stored strictly inside private per-user app storage on your Android device — never uploaded to our servers and never requiring broad device storage permissions.</li>
+        <li><strong>No background GPS tracking:</strong> The app does not track your live location. Distance estimates are calculated offline from fixed county anchor points relative to your chosen Home Base County.</li>
+        <li><strong>Full control &amp; instant deletion:</strong> You can edit your profile and touring records at any time or permanently delete your account inside the app in seconds.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="overline">1. Who We Are</p>
+      <h2>Data Controller &amp; Contact Details</h2>
+      <p>This Privacy Policy explains how <strong>Neil Brian Richardson</strong>, trading as <strong>UK County Tours</strong> (United Kingdom), collects, uses, and protects personal data when you use the <strong>UK County Tours</strong> Android application (<code>com.ukcountytours.app</code>) and associated web pages.</p>
+      <p>For any privacy questions, data access requests, or deletion requests, please contact: <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a>.</p>
+    </section>
+
+    <section class="card">
+      <p class="overline">2. Information We Collect &amp; Where It Is Stored</p>
+      <h2>Data Stored to Run Your Account</h2>
+      <p>We only collect the minimum data needed to authenticate your account, sync your touring log, and unlock any optional packs you choose:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>What Is Stored</th>
+            <th>Where It Lives</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Account &amp; Profile</strong></td>
+            <td>Email address, unique account ID (UID), display name, Home Base County, travel mode, travel companions, quick travel note, app version, account timestamps, and entitlement status (Free, Premier, or unlocked expansion packs).</td>
+            <td>Firebase Authentication &amp; Cloud Firestore</td>
+          </tr>
+          <tr>
+            <td><strong>Touring Progress &amp; Diary</strong></td>
+            <td>UK (109 regions) and unlocked European pack Visited statuses, Go Next flags, Visit Dates, Route &amp; Access Notes, vehicle profiles (including optional MOT/Service due dates), My Stays entries (site name, county, postcode, dates, stay type, pitch/room, optional gate/Wi-Fi notes, ratings, costs, tags, notes), checklists, and earned badges.</td>
+            <td>Cloud Firestore (scoped strictly to your UID)</td>
+          </tr>
+          <tr>
+            <td><strong>Photos &amp; Videos</strong></td>
+            <td>Private in-app copies of photos and videos you voluntarily attach to counties or stays, plus local captions and compact-photo preference.</td>
+            <td>Strictly on your Android device (never uploaded to our cloud)</td>
+          </tr>
+          <tr>
+            <td><strong>Purchase Records</strong></td>
+            <td>One-time purchase confirmation status (Premier Pass / European Expansion Packs). Payment card and billing details are handled solely by Google Play and are never visible to us.</td>
+            <td>Google Play Billing &amp; entitlement flags in Firestore</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="callout">
+        <strong>Zero broad photo permissions:</strong> UK County Tours uses the official Android System Photo Picker. Broad permissions such as <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, and <code>READ_EXTERNAL_STORAGE</code> are explicitly removed from the app manifest. Only the specific items you choose are copied into private app storage, and your phone's main Camera Roll / Gallery is never modified or deleted.
+      </div>
+    </section>
+
+    <section class="card">
+      <p class="overline">3. How &amp; Why We Use Your Data</p>
+      <h2>Lawful Bases Under UK GDPR</h2>
+      <p>We process your personal data only on valid legal grounds under the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018:</p>
+      <ul>
+        <li><strong>Performance of a contract:</strong> To create and secure your login, sync your counties, stays, route notes, and badges across sessions, and deliver any Premier Pass or European Expansion Packs you unlock.</li>
+        <li><strong>Legitimate interests:</strong> To keep the app reliable and secure, prevent unauthorised access or misuse, respond to support emails, and understand basic aggregate app health (such as app version and active account counts) without third-party ad tracking.</li>
+        <li><strong>Legal obligations:</strong> Where we are required to keep or disclose records by applicable law, tax rules, or valid legal processes.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="overline">4. Service Providers &amp; International Transfers</p>
+      <h2>Trusted Infrastructure Partners</h2>
+      <p>We do not sell your personal information. We rely on two core Google services to operate the app safely:</p>
+      <ul>
+        <li><strong>Google Firebase (Firebase Authentication &amp; Cloud Firestore):</strong> Provides encrypted account login, password resets, and cloud database storage. All data is encrypted in transit using HTTPS/TLS and encrypted at rest by Google.</li>
+        <li><strong>Google Play Billing:</strong> Processes optional one-time in-app purchases and purchase restoration securely through your Google Play account.</li>
+      </ul>
+      <p>Because Google operates global cloud infrastructure, data may be processed in the United Kingdom, the European Economic Area, or the United States under appropriate safeguards recognised by UK data protection law (such as the UK Extension to the EU-US Data Privacy Framework and Standard Contractual Clauses).</p>
+    </section>
+
+    <section class="card">
+      <p class="overline">5. Security &amp; Shared Devices</p>
+      <h2>How Your Data Is Protected</h2>
+      <ul>
+        <li><strong>Strict per-account cloud access:</strong> Cloud Firestore security rules restrict reading and writing of your touring data strictly to your authenticated account UID (plus read-only support and entitlement management by the app owner for troubleshooting and tester support).</li>
+        <li><strong>Per-user on-device media isolation:</strong> Private photos and videos are separated by account UID inside the app's private sandbox. If more than one person signs in on the same device, neither account can view or delete the other's in-app media.</li>
+        <li><strong>Standard Android device note:</strong> Uninstalling UK County Tours or using Android's system <em>Clear storage</em> option removes the app's private on-device folder for that Android device profile (while leaving your phone's main Camera Roll / Gallery untouched).</li>
+      </ul>
+    </section>
+
+    <section class="card danger">
+      <p class="overline danger-text">6. Data Retention &amp; Account Deletion</p>
+      <h2>How Long We Keep Data &amp; How to Delete It</h2>
+      <p>We keep your account and synced touring records only for as long as your account remains active. You can permanently erase everything at any time:</p>
+      <ul>
+        <li><strong>Instant in-app deletion:</strong> Open <strong>Settings → Data Sync &amp; Backup → Delete Account</strong> (or <strong>My Profile → Delete Account</strong>), re-enter your password, type <code>DELETE</code>, and confirm. This immediately deletes your Firebase Authentication login, all Cloud Firestore touring documents, and your private on-device media folder.</li>
+        <li><strong>Web / email request:</strong> If you have already uninstalled the app, follow our <a href="delete-account.html">Account &amp; Data Deletion page</a> or email <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a> from your registered address. Requests are acknowledged within 7 days and completed within 30 days.</li>
+        <li><strong>Exceptions:</strong> Google Play retains its own transaction history for one-time in-app purchases under Google's legal and tax obligations. Brief support email records may be kept temporarily to evidence that a deletion request was fulfilled, then deleted.</li>
+      </ul>
+      <a class="cta" href="delete-account.html">Open Account Deletion Guide</a>
+    </section>
+
+    <section class="card">
+      <p class="overline">7. Your Privacy Rights</p>
+      <h2>Rights Under UK GDPR</h2>
+      <p>Depending on where you live — including under the UK GDPR — you have the right to:</p>
+      <ul>
+        <li><strong>Access</strong> a copy of the personal data we hold about you.</li>
+        <li><strong>Rectify</strong> inaccurate or incomplete details (most profile and touring fields can also be edited directly inside the app).</li>
+        <li><strong>Erase</strong> your personal data and account at any time.</li>
+        <li><strong>Restrict or object</strong> to certain processing, and request <strong>data portability</strong> of information you provided to us.</li>
+        <li><strong>Lodge a complaint</strong> with the UK supervisory authority, the Information Commissioner's Office (ICO), at <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer">ico.org.uk</a>, though we always welcome the chance to resolve any concern directly first via <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="overline">8. Children's Privacy &amp; Policy Updates</p>
+      <h2>Age Limit &amp; Changes to This Policy</h2>
+      <p><strong>Children's Privacy:</strong> UK County Tours is a general-audience touring log designed for adult and family trip planning and is not directed at children under 13 (or under 16 where local law sets a higher digital consent age). We do not knowingly collect personal data from children under 13. If you believe a child has created an account, please email <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a> and we will promptly delete it.</p>
+      <p><strong>Updates:</strong> We may update this Privacy Policy as new app features arrive or legal requirements change. The latest version will always be published at this URL with the updated date shown below.</p>
+    </section>
+
+    <footer>
+      <p>UK County Tours • <a href="privacy-policy.html">Privacy Policy</a> • <a href="terms-of-service.html">Terms of Service</a> • <a href="delete-account.html">Delete Account</a></p>
+      <p>Support &amp; Privacy Contact: <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a></p>
+      <p>Last updated: December 2026</p>
+    </footer>
+  </main>
+</body>
+</html>

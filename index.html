@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UK County Tours — Track Every UK County You Explore</title>
+  <meta
+    name="description"
+    content="Track every UK county you explore across England, Wales, Scotland, and Northern Ireland. Offline vector maps, 55 touring badges, vehicle & route notes, and shareable progress maps — coming soon to Google Play."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="UK County Tours — Coming Soon to Google Play" />
+  <meta
+    property="og:description"
+    content="Track all 109 UK regions offline, earn 55 touring badges, and share your travel progress map. Built for caravanning, motorhoming, and UK road trips."
+  />
+  <meta property="og:url" content="https://ukcountytours.github.io/" />
+  <meta property="og:image" content="https://ukcountytours.github.io/app-icon.png" />
+  <link rel="icon" type="image/png" href="app-icon.png" />
+  <style>
+    :root {
+      --canvas: #F6F4EF;
+      --surface: #FFFFFF;
+      --soft-tint: #EDE9E2;
+      --hairline: #DDD5CA;
+      --ink: #4A423C;
+      --muted-ink: #756B63;
+      --terracotta: #CF7B52;
+      --terracotta-dark: #B5643D;
+      --active-peach: #F4DFD2;
+      --sage: #4E7D5E;
+      --gold: #C8943E;
+      --teal: #3A666B;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 40px;
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Plus Jakarta Sans", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 26px 24px;
+      margin-bottom: 16px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 32px 24px 28px;
+    }
+
+    .app-icon {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      display: block;
+      margin: 0 auto 14px;
+    }
+
+    .status-pill {
+      display: inline-block;
+      background: var(--active-peach);
+      color: var(--terracotta-dark);
+      border: 1px solid rgba(207, 123, 82, 0.35);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .tagline {
+      margin: 0 auto 20px;
+      max-width: 500px;
+      font-size: 15.5px;
+      color: var(--muted-ink);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--terracotta);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      letter-spacing: 0.4px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--terracotta-dark);
+    }
+
+    .overline {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--muted-ink);
+      margin: 0 0 6px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .feature-list li {
+      padding: 12px 0;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .feature-list li:first-child {
+      padding-top: 4px;
+      border-top: none;
+    }
+
+    .feature-title {
+      display: block;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .feature-desc {
+      display: block;
+      font-size: 14px;
+      color: var(--muted-ink);
+    }
+
+    .note-box {
+      background: var(--canvas);
+      border: 1px solid var(--hairline);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .note-box strong {
+      color: var(--sage);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 13.5px;
+      color: var(--muted-ink);
+    }
+
+    .footer-links {
+      margin-bottom: 10px;
+      line-height: 1.9;
+    }
+
+    .footer a {
+      color: var(--terracotta);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .footer a:hover {
+      color: var(--terracotta-dark);
+    }
+
+    .dot {
+      margin: 0 6px;
+      color: var(--muted-ink);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card hero">
+      <img src="app-icon.png" alt="UK County Tours Waymarker Stamp App Icon" class="app-icon" />
+      <div class="status-pill">Coming Soon to Google Play</div>
+      <h1>UK County Tours</h1>
+      <p class="tagline">
+        Track every UK county you explore — an offline-first touring map, travel diary, and badge log built for caravanning, motorhoming, and road trips across the UK.
+      </p>
+      <div class="cta-row">
+        <a
+          class="btn-primary"
+          href="mailto:ukcountytours@gmail.com?subject=UK%20County%20Tours%20Enquiry"
+        >
+          GET IN TOUCH
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <p class="overline">WHAT'S INSIDE</p>
+      <h2>Designed for Real UK Touring</h2>
+      <ul class="feature-list">
+        <li>
+          <span class="feature-title">All 109 UK Regions — 100% Offline Maps</span>
+          <span class="feature-desc">
+            Pinch-to-zoom vector maps covering England (48), Wales (22), Scotland (32), and Northern Ireland (7), with automatic offline mileage from your Home Base County and zero GPS tracking.
+          </span>
+        </li>
+        <li>
+          <span class="feature-title">55 Touring Badges &amp; Shareable Progress Maps</span>
+          <span class="feature-desc">
+            Unlock milestones from County Collector and Four Corners to 20,000 Miler, and export clean 4:5 map cards to share your travels with friends and family.
+          </span>
+        </li>
+        <li>
+          <span class="feature-title">Logbooks Built for the Road</span>
+          <span class="feature-desc">
+            Keep visit dates, Go Next flags, vehicle specs &amp; route notes, optional Premier My Stays logs, private on-device photo galleries, and optional Expansion Packs — one-time unlocks, never a subscription.
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="overline">LAUNCH STATUS</p>
+      <h2>Private Testing Underway</h2>
+      <div class="note-box">
+        <strong>Almost ready for the road:</strong> UK County Tours is currently in private testing ahead of its release on Google Play. Once live, this page will link straight to the store listing.
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-links">
+        UK County Tours<span class="dot">&bull;</span><a href="privacy-policy.html">Privacy Policy</a><span class="dot">&bull;</span><a href="terms-of-service.html">Terms of Service</a><span class="dot">&bull;</span><a href="delete-account.html">Delete Account</a>
+      </div>
+      <div>
+        Support &amp; Privacy Contact:
+        <a href="mailto:ukcountytours@gmail.com">ukcountytours@gmail.com</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
